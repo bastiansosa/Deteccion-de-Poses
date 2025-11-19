@@ -1,0 +1,27 @@
+# Requisitos del Detector de Poses con IA
+
+# Biblioteca principal de MediaPipe para detección de poses
+mediapipe==0.10.21
+
+# OpenCV para procesamiento de imágenes y video
+opencv-python==4.11.0.86
+
+# NumPy para operaciones matemáticas
+numpy==1.26.4
+
+# Matplotlib para visualización de resultados
+matplotlib==3.10.7
+
+# Pillow para manejo de imágenes
+pillow==12.0.0
+
+# Dependencias automáticas que se instalarán:
+# - absl-py (logging y flags)
+# - protobuf (serialización de datos)
+# - flatbuffers (estructuras de datos eficientes)
+# - attrs (decoradores de clases)
+# - jax, jaxlib (computación numérica acelerada)
+# - ml-dtypes (tipos de datos para ML)
+# - scipy (operaciones científicas)
+# - sentencepiece (tokenización de texto)
+# - sounddevice (audio, opcional)
